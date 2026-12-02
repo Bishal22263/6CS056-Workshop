@@ -7,3 +7,6 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+.form-group input[type="password"] { width: 100%; max-width: 400px; padding: 6px; }
+.navbar .inline-form { margin-left: 20px; }
