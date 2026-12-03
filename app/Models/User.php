@@ -27,11 +27,13 @@ class User extends Authenticatable
     {
         return [
             'email_verified_at' => 'datetime',
-            'password' => 'hashed',              // makes sure the password is hashed
+            'password' => 'hashed',              
         ];
     }
 
-    // ADD this method: one user has many courses
+    /**
+     * one user has many courses
+     */
     public function courses(): HasMany
     {
         return $this->hasMany(Course::class);

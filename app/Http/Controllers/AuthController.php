@@ -25,7 +25,7 @@ class AuthController extends Controller
             return redirect()->intended(route('courses.index'));
         }
 
-        // Same message whether the email or the password is wrong
+        
         return back()
             ->withErrors(['email' => 'The provided credentials are incorrect.'])
             ->onlyInput('email');

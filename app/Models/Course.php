@@ -3,7 +3,7 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Database\Eloquent\Relations\BelongsTo;     // ADD this import
+use Illuminate\Database\Eloquent\Relations\BelongsTo;     
 
 class Course extends Model
 {
@@ -14,7 +14,7 @@ class Course extends Model
         'fee',
         'difficulty',
         'is_active',
-        // do NOT add 'user_id' here
+        
     ];
 
     protected function casts(): array
